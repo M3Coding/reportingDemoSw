@@ -15,7 +15,7 @@ const number = process.env.SW_NUMBER;
 const personalNum = process.env.PERSONAL_NUMBER;
 
 const brandUrl = `https://${space}/api/relay/rest/registry/beta/brands`;
-const messagingUrl = 'https://coding-4-life-corp.signalwire.com/api/messaging/logs';
+const messagingUrl = `https://${space}/api/messaging/logs`;
 const credentials =btoa(`${projectID}:${token}`);
 const options = {method: 'GET', headers: {Authorization: `Basic ${credentials}`}};
 
